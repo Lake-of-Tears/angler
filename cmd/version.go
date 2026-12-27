@@ -8,7 +8,7 @@ import (
 )
 
 var (
-	Version = "0.2.31"
+	Version = "0.2.32"
 	Commit  = "none"
 	Date    = "unknown"
 	BuiltBy = "local"
