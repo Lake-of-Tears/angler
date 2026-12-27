@@ -30,6 +30,11 @@ Examples:
   angler catalog access list main
   angler catalog manifest
   angler catalog anomalies detect --table users
+  angler catalog ontology get main
+  angler catalog ontology export main --format ossie --out ontology.yaml
+  angler catalog ontology profile main --batch-size 5
+  angler catalog ontology compile main --watch
+  angler catalog ontology search main "net sales"
 
 ```
 angler catalog [flags]
@@ -72,6 +77,7 @@ angler catalog [flags]
 * [angler catalog ls](angler_catalog_ls.md)	 - List all registered catalogs in the active workspace
 * [angler catalog manifest](angler_catalog_manifest.md)	 - Export catalog manifest projection JSON
 * [angler catalog migrate](angler_catalog_migrate.md)	 - Batch migrate an entire catalog's tables between Parquet and Iceberg
+* [angler catalog ontology](angler_catalog_ontology.md)	 - Inspect, export, import, profile, compile, search, edit, and certify catalog ontologies (alias: ont)
 * [angler catalog rollback](angler_catalog_rollback.md)	 - Batch roll back an entire catalog's Iceberg tables to Parquet
 * [angler catalog schemas](angler_catalog_schemas.md)	 - Manage and inspect catalog database schemas
 * [angler catalog tables](angler_catalog_tables.md)	 - Manage and inspect catalog tables

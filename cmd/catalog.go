@@ -61,7 +61,12 @@ Examples:
   angler catalog directory
   angler catalog access list main
   angler catalog manifest
-  angler catalog anomalies detect --table users`,
+  angler catalog anomalies detect --table users
+  angler catalog ontology get main
+  angler catalog ontology export main --format ossie --out ontology.yaml
+  angler catalog ontology profile main --batch-size 5
+  angler catalog ontology compile main --watch
+  angler catalog ontology search main "net sales"`,
 	RunE: func(cmd *cobra.Command, args []string) error {
 		return runCatalogList()
 	},
